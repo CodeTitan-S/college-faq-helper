@@ -10,5 +10,7 @@ while True:
         print("Bot: Apply for a bus pass at the transport office.")
     elif "hostel" in question:
         print("Bot: Hostel gates close at 8:30 pm.")
+    elif "rkb" in question:
+        print("Bot: Take left from the main block")
     else:
         print("Bot: I do not know. Please contact the office.")
