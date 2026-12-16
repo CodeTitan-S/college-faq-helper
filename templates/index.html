@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JJCET FAQ Helper</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main>
+  <h1>JJCET FAQ Helper</h1>
+  <p class="note">Ask about JJCET library timings, exams, attendance, bus pass, hostel, Wi-Fi, or certificates.</p>
+  <form method="post">
+    <label for="question">Your question</label>
+    <input id="question" name="question" value="{{ question }}" autofocus>
+    <button type="submit">Ask</button>
+  </form>
+  {% if question %}
+  <section class="reply">
+    <p>You asked: {{ question }}</p>
+  </section>
+  {% endif %}
+</main>
+</body>
+</html>
